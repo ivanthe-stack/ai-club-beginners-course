@@ -15,6 +15,12 @@
 | 3 | [Текст и първи модел](03-tekst-i-parvi-model/) — преговор на функции и списъци, текст, модел ябълка/круша, проверка с нови плодове | [slides](https://tues-ai.github.io/ai-club-beginners-course/03-tekst-i-parvi-model/slides/) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TUES-AI/ai-club-beginners-course/blob/main/03-tekst-i-parvi-model/zadachi.ipynb) | [решаване на живо](03-tekst-i-parvi-model/resheniya/reshavane-na-zhivo.ipynb) |
 | 4 | [Функции](04-funkcii/) — математика: какво е функция, графики, линейна и квадратна функция, връзка с моделите | [лекция](https://tues-ai.github.io/ai-club-beginners-course/04-funkcii/) · [PDF](https://tues-ai.github.io/ai-club-beginners-course/04-funkcii/lekciya.pdf) | [задачи (PDF)](https://tues-ai.github.io/ai-club-beginners-course/04-funkcii/zadachi.pdf) | — |
 
+## Домашно след уроци 1–4
+
+[Отвори в Colab](https://colab.research.google.com/github/TUES-AI/ai-club-beginners-course/blob/main/domashno-1-4/zadachi.ipynb) · [Тетрадка в GitHub](domashno-1-4/zadachi.ipynb)
+
+9 независими задачи за преговор на цикли, функции, списъци, текст и линейни и квадратни функции. Задача 10 е по желание: модел с праг и проверка с нови данни.
+
 ## Как се работи с тетрадките
 
 1. Натисни бутона **Open in Colab** — тетрадката се отваря в браузъра, без инсталация.
